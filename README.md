@@ -1,0 +1,22 @@
+# Mark Solutions
+
+Site comercial de um estúdio de desenvolvimento sob medida. A página inicial apresenta serviços, ideias por segmento, processo e briefing. A página `dist/portfolio.html` está pronta para receber a curadoria de projetos.
+
+## Executar
+
+Sirva o diretório `dist/` por HTTP. O site é estático e não exige instalação de dependências nem compilação. Os caminhos relativos permitem hospedá-lo em um subdiretório.
+
+## Briefing
+
+O formulário monta a mensagem no navegador. O visitante pode revisar, copiar, baixar ou abrir a conversa de WhatsApp com a mensagem preenchida. Para trocar o número comercial, edite `whatsapp` em `dist/assets/site.js`.
+
+## Identidade visual
+
+- **Monograma.** O M geométrico funciona também em tamanho pequeno. O arquivo `dist/assets/mark.svg` é o símbolo e favicon.
+- **Paleta.** Grafite `#0c0e0d` como fundo, verde-lima `#c5fa53` em chamadas à ação e marfim `#f4f5ec` nos títulos.
+- **Tipografia.** Space Grotesk nos títulos e DM Sans na leitura e nos controles, com fallback para fontes do sistema.
+- **Arte de abertura.** `dist/assets/hero.jpg`, criada com o gerador de imagens integrado.
+
+Prompt da arte:
+
+> Premium abstract 3D hero artwork for a Brazilian bespoke digital studio website. Square crop. One large sculptural angular M monogram made of twin interlocking beveled ribbons of luminous acid-lime green translucent glass and graphite metal, hovering diagonally in deep black-green studio space. Subtle green spotlight and fine hairline grid on the floor, restrained grain and reflections. The M is readable as a sculptural form, fully visible with space around it, broad muscular facets. Charcoal near-black edges, acid lime #c4ff43, high-end product photography, cinematic hard light, sharp geometry. No letters other than the abstract M, no text, no UI, no watermarks.
