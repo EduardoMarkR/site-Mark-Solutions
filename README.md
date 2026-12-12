@@ -6,6 +6,15 @@ Site comercial de um estúdio de desenvolvimento sob medida. A página inicial a
 
 Sirva o diretório `dist/` por HTTP. O site é estático e não exige instalação de dependências nem compilação. Os caminhos relativos permitem hospedá-lo em um subdiretório.
 
+## Publicar no Vercel
+
+1. Abra o painel do Vercel e escolha **Add New → Project**.
+2. Importe **EduardoMarkR/site-Mark-Solutions** pela integração com o GitHub. Use a raiz do repositório como **Root Directory**.
+3. Clique em **Deploy**. O arquivo `vercel.json` define **Other** como framework e publica a pasta `dist/` diretamente. As etapas de instalação e compilação ficam vazias.
+4. Abra a URL gerada e confira a página inicial, a aba Portfólio e o botão de WhatsApp no briefing.
+
+Para uso comercial, use um plano Vercel que permita essa finalidade, como o Pro. O plano Hobby é reservado para uso pessoal ou não comercial. [Termos do Vercel](https://vercel.com/legal/terms)
+
 ## Briefing
 
 O formulário monta a mensagem no navegador. O visitante pode revisar, copiar, baixar ou abrir a conversa de WhatsApp com a mensagem preenchida. Para trocar o número comercial, edite `whatsapp` em `dist/assets/site.js`.
