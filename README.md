@@ -2,9 +2,25 @@
 
 Site comercial de um estúdio de desenvolvimento sob medida. A página inicial apresenta serviços, ideias por segmento, processo e briefing. A página `dist/portfolio.html` está pronta para receber a curadoria de projetos.
 
-## Executar
+## Arquivos do site
 
-Sirva o diretório `dist/` por HTTP. O site é estático e não exige instalação de dependências nem compilação. Os caminhos relativos permitem hospedá-lo em um subdiretório.
+| Arquivo | Conteúdo |
+| --- | --- |
+| [Página inicial](dist/index.html) | Serviços, exemplos por segmento e formulário de briefing. |
+| [Portfólio](dist/portfolio.html) | Página reservada para a seleção de projetos. |
+| [CSS](dist/assets/site.css) | Identidade visual e layout responsivo. |
+| [JavaScript](dist/assets/site.js) | Menu móvel e geração do briefing para o WhatsApp. |
+| [Configuração do Vercel](vercel.json) | Publicação dos arquivos de `dist/`. |
+
+## Visualizar localmente
+
+Com o Node.js instalado, abra o terminal na raiz do repositório e execute o comando abaixo.
+
+```sh
+npx serve dist
+```
+
+Abra a URL que aparecer no terminal. O site é estático e pode ser publicado diretamente a partir de `dist/`.
 
 ## Publicar no Vercel
 
@@ -26,6 +42,6 @@ O formulário monta a mensagem no navegador. O visitante pode revisar, copiar, b
 - **Tipografia.** Space Grotesk nos títulos e DM Sans na leitura e nos controles, com fallback para fontes do sistema.
 - **Arte de abertura.** `dist/assets/hero.jpg`, criada com o gerador de imagens integrado.
 
-Prompt da arte:
+### Prompt da arte
 
 > Premium abstract 3D hero artwork for a Brazilian bespoke digital studio website. Square crop. One large sculptural angular M monogram made of twin interlocking beveled ribbons of luminous acid-lime green translucent glass and graphite metal, hovering diagonally in deep black-green studio space. Subtle green spotlight and fine hairline grid on the floor, restrained grain and reflections. The M is readable as a sculptural form, fully visible with space around it, broad muscular facets. Charcoal near-black edges, acid lime #c4ff43, high-end product photography, cinematic hard light, sharp geometry. No letters other than the abstract M, no text, no UI, no watermarks.
